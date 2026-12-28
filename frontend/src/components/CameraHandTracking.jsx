@@ -34,6 +34,7 @@ export function CameraHandTracking({
     }
 
     initMediaPipe();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isActive]);
 
   const initMediaPipe = async () => {

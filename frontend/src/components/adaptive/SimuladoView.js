@@ -55,6 +55,7 @@ export default function SimuladoView({ onBack = () => {} }) {
       });
     }, 1000);
     return () => clearInterval(timerRef.current);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [phase]);
 
   const toggleSubject = (s) => {

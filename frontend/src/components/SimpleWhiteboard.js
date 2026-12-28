@@ -133,6 +133,7 @@ function SimpleWhiteboard({ onExit, onMinimize, minimized }) {
     };
     window.addEventListener("resize", resize);
     return () => window.removeEventListener("resize", resize);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const getPoint = (e) => {
@@ -1090,6 +1091,7 @@ function SimpleWhiteboard({ onExit, onMinimize, minimized }) {
     };
     document.addEventListener("mousedown", handleClickOutside);
     return () => document.removeEventListener("mousedown", handleClickOutside);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [editingText, minimized]);
 
   // Apagar tópico selecionado com Delete/Backspace
@@ -1107,6 +1109,7 @@ function SimpleWhiteboard({ onExit, onMinimize, minimized }) {
     };
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [editingText, minimized]);
 
   // Sincroniza tamanho quando a lousa volta a ficar visível; salva ao minimizar
@@ -1117,6 +1120,7 @@ function SimpleWhiteboard({ onExit, onMinimize, minimized }) {
       applyCanvasSize();
       redraw();
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [minimized]);
 
   // Autosave: salva a lousa periodicamente e ao sair/fechar

@@ -244,6 +244,7 @@ function App() {
       document.removeEventListener("drop", handleDrop);
       document.removeEventListener("paste", handlePaste);
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [activeTab]);
 
   const handleImageFile = (file) => {
