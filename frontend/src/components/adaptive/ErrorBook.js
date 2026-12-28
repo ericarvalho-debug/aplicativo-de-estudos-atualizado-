@@ -31,6 +31,7 @@ export default function ErrorBook({ onBack }) {
     }
   };
 
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => { load(); }, [showResolved, subject]);
 
   const resolve = async (id) => {

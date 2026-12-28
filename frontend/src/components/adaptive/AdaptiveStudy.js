@@ -56,6 +56,7 @@ export default function AdaptiveStudy({ autoStart = false, autoView = null, onAu
     };
     start();
     return () => { cancelled = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [autoStart]);
 
   const startSession = (s) => {

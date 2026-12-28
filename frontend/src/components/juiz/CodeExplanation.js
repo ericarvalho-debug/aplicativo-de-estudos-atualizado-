@@ -33,6 +33,7 @@ export function CodeExplanation({
       setExamples([]);
       setRelatedConcepts([]);
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isOpen, selection, code, language, problem]);
 
   const generateExplanation = useCallback(async () => {

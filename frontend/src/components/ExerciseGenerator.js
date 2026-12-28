@@ -134,12 +134,14 @@ export default function ExerciseGenerator() {
       formData.append('number_of_exercises', numberOfExercises.toString());
       formData.append('mode', activeMode);
       if (selectedFile) {
-        formData.append('file', selectedFile);
+        // O backend espera o campo chamado "image" (UploadFile) — enviar como
+        // "file" fazia o upload ser ignorado silenciosamente.
+        formData.append('image', selectedFile);
       }
 
       const response = await axios.post(`${API}/exercises/generate`, formData, {
         headers: { 'Content-Type': 'multipart/form-data' },
-        timeout: 30000
+        timeout: 120000
       });
 
       if (response.data?.exercises?.length > 0) {
